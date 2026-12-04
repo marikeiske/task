@@ -1,3 +1,9 @@
+# E-tasks — Frontend Snapshot
+
+Educational Vite-style frontend skeleton. The HTML defines the root element and references `/src/main.jsx`, but the inspected tree does not contain that entry point. Restore missing source files before attempting a build. This snapshot does not establish implemented task management features.
+
+## Previous documentation
+
 <p align="center">
   <img alt="Rocketseat Education" src="https://avatars.githubusercontent.com/u/69590972?s=200&v=4" width="100px" />
 </p>
